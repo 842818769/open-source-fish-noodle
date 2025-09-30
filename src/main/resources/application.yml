@@ -1,0 +1,42 @@
+# 开源鱼粉项目配置
+spring:
+  application:
+    name: open-source-fish-noodle
+  main:
+    banner-mode: off
+
+# 配方配置
+recipe:
+  fish-noodle:
+    # 基础配置
+    default-cooking-time: 240
+    default-noodle-weight: 300.0
+    default-fish-weight: 500.0
+
+    # 质量配置
+    min-freshness-level: 8
+    target-soup-concentration: 7.5
+
+    # 功能开关
+    strict-quality-check: true
+    enable-customization: true
+    log-production-process: true
+
+    # 商业机密 (这些在实际开源时会隐藏)
+    secret-spices: "家传23味香料配比，熬制前需用白酒浸泡"
+    soup-enhancer: "猪骨+鸡架+金华火腿同熬，提取复合鲜味"
+    special-technique: "三次去腥法：流水冲洗→料酒腌制→姜片煎制"
+
+# 日志配置
+logging:
+  level:
+    com.fishnoodle: INFO
+  pattern:
+    console: "%d{HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
+
+# 项目信息
+project:
+  version: 1.0.0-RELEASE
+  author: "前金融程序员，现熬粉师"
+  location: "广州天河上社"
+  philosophy: "代码会过期，但好味道不会"
